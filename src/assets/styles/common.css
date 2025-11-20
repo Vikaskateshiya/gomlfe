@@ -1,0 +1,18 @@
+.loading-text {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #0A0A23 20%, #ffffff 40%, #0A0A23 60%);
+  background-size: 200% auto;
+  color: #0A0A23;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 1.5s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% center;
+  }
+}

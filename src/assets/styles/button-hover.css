@@ -1,0 +1,269 @@
+/* Louna AI Brand Button Styles */
+
+/* Primary Buttons - Louna Brand Blue */
+.btn-primary,
+.cta-primary,
+.cta-primary-large,
+.card-action-primary,
+.card-action-save {
+  background-color: var(--louna-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--louna-primary) !important;
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-primary:hover:not(:disabled),
+.btn-primary:focus:not(:disabled),
+.cta-primary:hover:not(:disabled),
+.cta-primary:focus:not(:disabled),
+.cta-primary-large:hover:not(:disabled),
+.cta-primary-large:focus:not(:disabled),
+.card-action-primary:hover:not(:disabled),
+.card-action-primary:focus:not(:disabled),
+.card-action-save:hover:not(:disabled),
+.card-action-save:focus:not(:disabled) {
+  background-color: var(--louna-primary-hover) !important;
+  border-color: var(--louna-primary-hover) !important;
+  color: #FFFFFF !important;
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled),
+.cta-primary:active:not(:disabled),
+.cta-primary-large:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: var(--louna-shadow-sm);
+  background-color: var(--louna-primary-dark) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-primary:disabled,
+.cta-primary:disabled,
+.cta-primary-large:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Secondary Buttons - Louna Brand Sky Blue */
+.btn-secondary,
+.cta-secondary,
+.card-action-secondary {
+  background-color: var(--louna-secondary);
+  color: white;
+  border-color: var(--louna-secondary);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-secondary:hover:not(:disabled),
+.cta-secondary:hover:not(:disabled),
+.card-action-secondary:hover:not(:disabled) {
+  background-color: var(--louna-secondary-dark);
+  border-color: var(--louna-secondary-dark);
+  color: white !important;
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-1px);
+}
+
+.btn-secondary:active:not(:disabled),
+.cta-secondary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: var(--louna-shadow-sm);
+}
+
+/* Success Buttons - Louna Brand */
+.btn-success,
+.card-action-success {
+  background-color: var(--louna-accent);
+  color: white;
+  border-color: var(--louna-accent);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-success:hover:not(:disabled),
+.card-action-success:hover:not(:disabled) {
+  background-color: #059669;
+  border-color: #059669;
+  color: white !important;
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-1px);
+}
+
+/* Danger Buttons - Louna Brand */
+.btn-danger,
+.card-action-cancel {
+  background-color: var(--louna-accent-error);
+  color: white;
+  border-color: var(--louna-accent-error);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-danger:hover:not(:disabled),
+.card-action-cancel:hover:not(:disabled) {
+  background-color: #DC2626;
+  border-color: #DC2626;
+  color: white !important;
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-1px);
+}
+
+/* Outline Primary - Louna Brand */
+.btn-outline-primary {
+  color: var(--louna-primary);
+  border-color: var(--louna-primary);
+  background-color: transparent;
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-outline-primary:hover:not(:disabled) {
+  background-color: var(--louna-primary);
+  border-color: var(--louna-primary);
+  color: #FFFFFF !important;
+  box-shadow: var(--louna-shadow-sm);
+}
+
+/* Outline Secondary - Louna Brand Sky Blue */
+.btn-outline-secondary {
+  color: var(--louna-secondary);
+  border-color: var(--louna-secondary);
+  background-color: transparent;
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--louna-radius-md);
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-outline-secondary:hover:not(:disabled) {
+  background-color: var(--louna-secondary);
+  border-color: var(--louna-secondary);
+  color: var(--louna-text-primary) !important; /* Use primary text color for readability */
+  box-shadow: var(--louna-shadow-sm);
+}
+
+/* Outline Success */
+.btn-outline-success {
+  color: var(--color-success);
+  border-color: var(--color-success);
+  background-color: transparent;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.btn-outline-success:hover:not(:disabled) {
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+  color: white !important;
+}
+
+/* Outline Info */
+.btn-outline-info {
+  color: var(--color-accent-blue);
+  border-color: var(--color-accent-blue);
+  background-color: transparent;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.btn-outline-info:hover:not(:disabled) {
+  background-color: var(--color-accent-blue);
+  border-color: var(--color-accent-blue);
+  color: white !important;
+}
+
+/* Outline Warning */
+.btn-outline-warning {
+  color: var(--color-warning);
+  border-color: var(--color-warning);
+  background-color: transparent;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.btn-outline-warning:hover:not(:disabled) {
+  background-color: var(--color-warning);
+  border-color: var(--color-warning);
+  color: var(--color-text-primary) !important;
+}
+
+/* Outline Danger */
+.btn-outline-danger {
+  color: var(--color-error);
+  border-color: var(--color-error);
+  background-color: transparent;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.btn-outline-danger:hover:not(:disabled) {
+  background-color: var(--color-error);
+  border-color: var(--color-error);
+  color: white !important;
+}
+
+/* Default Card Action Buttons */
+.card-action-button {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-medium) !important;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.card-action-button:hover:not(:disabled) {
+  background-color: var(--color-bg-hover);
+  border-color: var(--color-border-dark) !important;
+  color: var(--color-text-primary) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-action-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Button Base Styles - Louna Brand */
+.btn {
+  padding: var(--louna-spacing-sm) var(--louna-spacing-md);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  border-radius: var(--louna-radius-md);
+  font-weight: var(--font-weight-semibold);
+  transition: all var(--louna-transition-base);
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--louna-spacing-sm);
+  font-family: var(--louna-font-primary);
+}
+
+.btn-lg {
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--font-size-lg);
+}
+
+.btn-sm {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+}

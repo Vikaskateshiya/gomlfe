@@ -1,0 +1,357 @@
+.patient-form-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+@media (max-width: 768px) {
+  .patient-form-container {
+    padding: 0 8px;
+  }
+}
+
+/* MAIN CARD */
+.main-card {
+  border: 1px solid var(--louna-border-light);
+  border-radius: var(--louna-radius-lg);
+  box-shadow: var(--louna-shadow-sm);
+  padding: var(--louna-spacing-lg);
+  background-color: var(--louna-bg-primary);
+  transition: all var(--louna-transition-base);
+}
+
+@media (max-width: 768px) {
+  .main-card {
+    padding: 12px;
+  }
+}
+
+/* FOOTER CARD */
+.footer-card {
+  background: var(--louna-bg-secondary);
+  border: 1px solid var(--louna-border-light);
+  border-radius: var(--louna-radius-lg);
+  padding: var(--louna-spacing-md);
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+@media (min-width: 769px) {
+  .footer-card {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  
+  .footer-card .flex-grow-1 {
+    flex: 1;
+    min-width: 200px;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .footer-card .flex-grow-1 h5 {
+    writing-mode: horizontal-tb !important;
+    text-orientation: mixed !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 200px !important;
+    max-width: 100% !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+  }
+  
+  .footer-card .d-flex {
+    flex-direction: row;
+    flex-shrink: 0;
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-card .footer-icon {
+    align-self: center;
+    margin-bottom: 8px;
+  }
+  
+  .footer-card .flex-grow-1 {
+    text-align: center;
+    margin-bottom: 12px;
+    flex: 1 1 100%;
+  }
+  
+  .footer-card .d-flex {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px !important;
+  }
+  
+  .footer-card .d-flex button {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+.footer-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--louna-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* SECTION */
+.section-wrapper {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .section-wrapper {
+    margin-bottom: 16px;
+  }
+}
+
+.section {
+  padding: var(--louna-spacing-lg);
+  background: var(--louna-bg-secondary);
+  border-radius: var(--louna-radius-lg);
+  border: 1px solid var(--louna-border-light);
+  transition: all var(--louna-transition-base);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 16px;
+  }
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--louna-text-primary);
+  display: flex;
+  align-items: center;
+  font-family: var(--louna-font-heading);
+}
+
+.section-bar {
+  height: 3px;
+  border-radius: 3px;
+  margin: 6px 0 16px 0;
+}
+
+.section-bar.blue {
+  background: #4285f4;
+}
+.section-bar.red {
+  background: #dc3545;
+}
+.section-bar.green {
+  background: #28a745;
+}
+
+/* BUTTON ROW */
+.button-row {
+  margin-top: var(--louna-spacing-lg);
+  display: flex;
+  justify-content: end;
+  gap: var(--louna-spacing-md);
+  border-top: 1px solid var(--louna-border-light);
+  padding-top: var(--louna-spacing-lg);
+}
+
+/* SAVE BUTTON */
+.btn-save {
+  background: var(--louna-primary);
+  color: white;
+  border-radius: var(--louna-radius-md);
+  padding: var(--louna-spacing-sm) var(--louna-spacing-lg);
+  font-weight: var(--font-weight-semibold);
+  border: none;
+  height: 44px;
+  min-width: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--louna-spacing-sm);
+  cursor: pointer;
+  transition: all var(--louna-transition-base);
+  box-shadow: var(--louna-shadow-sm);
+  font-family: var(--louna-font-primary);
+}
+
+@media (max-width: 768px) {
+  .btn-save {
+    min-width: unset;
+    width: 100%;
+    padding: var(--louna-spacing-sm) var(--louna-spacing-md);
+  }
+}
+
+.btn-save:hover:not(:disabled) {
+  background: var(--louna-primary-hover);
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-1px);
+}
+
+.btn-save:disabled {
+  background: var(--louna-neutral-300);
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: 0.6;
+}
+
+.btn-save .save-icon-wrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+}
+
+/* CANCEL BUTTON */
+.btn-cancel {
+  height: 44px;
+  min-width: 130px;
+  border-radius: var(--louna-radius-md);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--louna-font-primary);
+  transition: all var(--louna-transition-base);
+}
+
+@media (max-width: 768px) {
+  .btn-cancel {
+    min-width: unset;
+    width: 100%;
+  }
+}
+
+/* Form Controls - Theme Aware with visible borders */
+.patient-form-container .form-control,
+.patient-form-container .form-select,
+.patient-form-container input,
+.patient-form-container select,
+.patient-form-container textarea {
+  color: var(--louna-text-primary) !important;
+  background-color: var(--louna-bg-primary) !important;
+  border: 1px solid var(--louna-border-light) !important;
+  font-family: var(--louna-font-primary);
+}
+
+/* Light theme: ensure borders and backgrounds are visible */
+:root:not([data-theme="dark"]) .patient-form-container .form-control,
+:root:not([data-theme="dark"]) .patient-form-container .form-select,
+:root:not([data-theme="dark"]) .patient-form-container input,
+:root:not([data-theme="dark"]) .patient-form-container select,
+:root:not([data-theme="dark"]) .patient-form-container textarea {
+  color: var(--louna-text-primary) !important;
+  background-color: #FFFFFF !important;
+  border: 1px solid var(--louna-border-light) !important;
+}
+
+.patient-form-container .form-control:focus,
+.patient-form-container .form-select:focus,
+.patient-form-container input:focus,
+.patient-form-container select:focus,
+.patient-form-container textarea:focus {
+  color: var(--louna-text-primary) !important;
+  background-color: var(--louna-bg-primary) !important;
+  border-color: var(--louna-primary) !important;
+  box-shadow: 0 0 0 3px var(--louna-primary-light) !important;
+  outline: none !important;
+}
+
+/* Light theme focus */
+:root:not([data-theme="dark"]) .patient-form-container .form-control:focus,
+:root:not([data-theme="dark"]) .patient-form-container .form-select:focus,
+:root:not([data-theme="dark"]) .patient-form-container input:focus,
+:root:not([data-theme="dark"]) .patient-form-container select:focus,
+:root:not([data-theme="dark"]) .patient-form-container textarea:focus {
+  background-color: #FFFFFF !important;
+  border-color: var(--louna-primary) !important;
+}
+
+.patient-form-container .form-control::placeholder,
+.patient-form-container input::placeholder,
+.patient-form-container textarea::placeholder {
+  color: var(--louna-text-tertiary) !important;
+}
+
+/* Form Labels */
+.patient-form-container .form-label,
+.patient-form-container label {
+  color: var(--louna-text-primary) !important;
+  font-family: var(--louna-font-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Dark mode specific overrides */
+[data-theme="dark"] .patient-form-container .form-control,
+[data-theme="dark"] .patient-form-container .form-select,
+[data-theme="dark"] .patient-form-container input,
+[data-theme="dark"] .patient-form-container select,
+[data-theme="dark"] .patient-form-container textarea {
+  color: var(--louna-text-primary) !important;
+  background-color: var(--louna-bg-primary) !important;
+}
+
+[data-theme="dark"] .patient-form-container .form-control:focus,
+[data-theme="dark"] .patient-form-container .form-select:focus,
+[data-theme="dark"] .patient-form-container input:focus,
+[data-theme="dark"] .patient-form-container select:focus,
+[data-theme="dark"] .patient-form-container textarea:focus {
+  color: var(--louna-text-primary) !important;
+  background-color: var(--louna-bg-primary) !important;
+}
+
+/* Footer card text */
+.footer-card h5 {
+  color: var(--louna-text-primary) !important;
+  font-family: var(--louna-font-heading);
+}
+
+/* Footer card tagline - white in dark mode */
+.footer-card .text-muted {
+  color: var(--louna-text-secondary) !important;
+}
+
+[data-theme="dark"] .footer-card .text-muted {
+  color: #FFFFFF !important;
+}
+
+/* Invalid feedback */
+.patient-form-container .invalid-feedback {
+  color: var(--louna-accent-error) !important;
+  font-family: var(--louna-font-primary);
+}
+
+/* Section bar colors - keep brand colors */
+.section-bar.blue {
+  background: var(--louna-accent-info);
+}
+.section-bar.red {
+  background: var(--louna-accent-error);
+}
+.section-bar.green {
+  background: var(--louna-accent);
+}

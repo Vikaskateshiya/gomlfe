@@ -1,0 +1,92 @@
+/* Settings Page Styles */
+
+.settings-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Settings Page Title - Theme-aware */
+.settings-page-title {
+  color: var(--louna-text-primary) !important;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: var(--louna-font-heading);
+}
+
+[data-theme="dark"] .settings-page-title {
+  color: #ffffff !important;
+}
+
+/* Settings Page Icon - Theme-aware */
+.settings-page-icon {
+  color: var(--louna-text-primary) !important;
+}
+
+[data-theme="dark"] .settings-page-icon {
+  color: #ffffff !important;
+}
+
+/* Settings Page Subtitle - Theme-aware */
+.settings-page-subtitle {
+  color: var(--louna-text-secondary) !important;
+  font-family: var(--louna-font-primary);
+}
+
+[data-theme="dark"] .settings-page-subtitle {
+  color: #ffffff !important;
+}
+
+/* Settings Cards - Use same styling as Help cards */
+.settings-card {
+  background: #4395ad !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--louna-radius-lg) !important;
+  box-shadow: var(--louna-shadow-sm) !important;
+  transition: all var(--louna-transition-base) !important;
+  padding: 2rem !important;
+  height: 100%;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .settings-card {
+  background: #4395ad !important;
+  border-color: #6fc6cd !important; /* Optional border for dark mode contrast */
+}
+
+.settings-card:hover {
+  background: #56a8be !important; /* 10% lighter for hover */
+  box-shadow: var(--louna-shadow-md) !important;
+  transform: translateY(-2px);
+  border-color: transparent !important;
+}
+
+[data-theme="dark"] .settings-card:hover {
+  background: #56a8be !important;
+  border-color: #6fc6cd !important;
+}
+
+/* Settings Card Icons - Always white */
+.settings-card svg {
+  color: #ffffff !important;
+  /* fill: #FFFFFF !important; */
+  stroke: #ffffff !important;
+}
+
+/* Settings Card Text - Always white */
+.settings-card h3 {
+  color: #ffffff !important;
+}
+
+.settings-card p {
+  color: #ffffff !important;
+  opacity: 0.9;
+}
+
+.settings-card span {
+  color: #ffffff !important;
+}
+
+.settings-card .d-flex {
+  color: #ffffff !important;
+}

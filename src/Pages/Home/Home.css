@@ -1,0 +1,165 @@
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInEase 0.6s ease-out forwards;
+}
+
+@keyframes fadeInEase {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dashboard Subtitle - White in dark mode */
+.dashboard-subtitle {
+  color: var(--louna-text-secondary) !important;
+}
+
+[data-theme="dark"] .dashboard-subtitle {
+  color: #ffffff !important;
+}
+
+/* Dashboard Stat Cards - Individual Styles (4 stat cards) */
+/* Background: #4395AD, White text and icons */
+/* Standalone card component - no Bootstrap .card class needed */
+.dashboard-stat-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  word-wrap: break-word;
+  background: #4395ad !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--louna-radius-lg) !important;
+  box-shadow: var(--louna-shadow-sm) !important;
+  transition: all var(--louna-transition-base) !important;
+  padding: 0 !important;
+  height: 100%;
+}
+
+/* Same style for both light and dark theme */
+[data-theme="dark"] .dashboard-stat-card {
+  background: #4395ad !important; /* Same as light theme */
+  border-color: #6fc6cd !important; /* Optional border for dark mode contrast */
+}
+
+.dashboard-stat-card:hover {
+  background: #56a8be !important; /* 10% lighter for hover */
+  box-shadow: var(--louna-shadow-md) !important;
+  transform: translateY(-2px);
+}
+
+/* Same hover style for both themes */
+[data-theme="dark"] .dashboard-stat-card:hover {
+  background: #56a8be !important; /* Same as light theme */
+  border-color: #6fc6cd !important;
+}
+
+/* Dashboard stat card body - replaces Bootstrap card-body */
+.dashboard-stat-card-body {
+  flex: 1 1 auto;
+  padding: var(--louna-spacing-lg) !important;
+}
+
+/* Stat Card Icons - Always white */
+.dashboard-stat-card .dashboard-stat-icon {
+  color: #ffffff !important;
+  /* fill: #FFFFFF !important; */
+  stroke: #ffffff !important;
+}
+
+/* Stat Card Values - Always white */
+.dashboard-stat-card .dashboard-stat-value {
+  color: #ffffff !important;
+  font-family: var(--louna-font-heading);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-2xl);
+}
+
+.dashboard-stat-card .dashboard-stat-value svg {
+  color: #ffffff !important;
+  /* fill: #ffffff !important; */
+}
+
+/* Stat Card Labels - Always white with slight opacity */
+.dashboard-stat-card .dashboard-stat-label {
+  color: #ffffff !important;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  opacity: 0.9;
+}
+
+/* Override Bootstrap text-muted within stat cards */
+.dashboard-stat-card .text-muted {
+  color: #ffffff !important;
+  opacity: 0.9;
+}
+
+/* Recent Sessions Cards - Individual Styles */
+/* Theme-aware background, different from stat cards */
+.recent-session-card {
+  background: var(--louna-bg-primary) !important;
+  border: 1px solid var(--louna-border-light) !important;
+  border-radius: var(--louna-radius-lg) !important;
+  box-shadow: var(--louna-shadow-sm) !important;
+  transition: all var(--louna-transition-base) !important;
+  padding: 0 !important;
+}
+
+[data-theme="dark"] .recent-session-card {
+  background: var(--louna-bg-primary) !important;
+  border-color: var(--louna-border-light) !important;
+}
+
+.recent-session-card:hover {
+  background: var(--louna-bg-hover) !important;
+  box-shadow: var(--louna-shadow-md) !important;
+  transform: translateY(-2px);
+  border-color: var(--louna-border-medium) !important;
+}
+
+[data-theme="dark"] .recent-session-card:hover {
+  background: var(--louna-bg-hover) !important;
+  border-color: var(--louna-border-medium) !important;
+}
+
+.recent-session-card .card-body {
+  padding: var(--louna-spacing-lg) !important;
+  color: var(--louna-text-primary) !important;
+}
+
+/* Recent Session Card Text - Theme-aware */
+.recent-session-card h5,
+.recent-session-card h6 {
+  color: var(--louna-text-primary) !important;
+}
+
+.recent-session-card .text-muted {
+  color: var(--louna-text-secondary) !important;
+}
+
+.recent-session-card small {
+  color: var(--louna-text-secondary) !important;
+}
+
+.recent-session-card p {
+  color: var(--louna-text-primary) !important;
+}
+
+.recent-session-card div {
+  color: var(--louna-text-primary) !important;
+}
+
+.recent-session-card svg {
+  color: var(--louna-text-primary) !important;
+  /* fill: var(--louna-text-primary) !important; */
+  stroke: var(--louna-text-primary) !important;
+}
+
+/* Badge styling within recent session cards */
+.recent-session-card .badge {
+  background-color: var(--louna-primary) !important;
+  color: #ffffff !important;
+  border: none !important;
+}

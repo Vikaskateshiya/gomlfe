@@ -1,0 +1,93 @@
+/* Help Page Styles */
+
+.help-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Help Page Title - Theme-aware */
+.help-page-title {
+  color: var(--louna-text-primary) !important;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: var(--louna-font-heading);
+}
+
+[data-theme="dark"] .help-page-title {
+  color: #ffffff !important;
+}
+
+/* Help Page Icon - Theme-aware */
+.help-page-icon {
+  color: var(--louna-text-primary) !important;
+}
+
+[data-theme="dark"] .help-page-icon {
+  color: #ffffff !important;
+}
+
+/* Help Page Subtitle - Theme-aware */
+.help-page-subtitle {
+  color: var(--louna-text-secondary) !important;
+  font-family: var(--louna-font-primary);
+}
+
+[data-theme="dark"] .help-page-subtitle {
+  color: #ffffff !important;
+}
+
+/* Help Cards - Use dashboard stat card color */
+.help-card {
+  background: #4395ad !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--louna-radius-lg) !important;
+  box-shadow: var(--louna-shadow-sm) !important;
+  transition: all var(--louna-transition-base) !important;
+  padding: 2rem !important;
+  height: 100%;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .help-card {
+  background: #4395ad !important;
+  border-color: #6fc6cd !important; /* Optional border for dark mode contrast */
+}
+
+.help-card:hover {
+  background: #56a8be !important; /* 10% lighter for hover */
+  box-shadow: var(--louna-shadow-md) !important;
+  transform: translateY(-2px);
+  border-color: transparent !important;
+}
+
+[data-theme="dark"] .help-card:hover {
+  background: #56a8be !important;
+  border-color: #6fc6cd !important;
+}
+
+/* Help Card Icons - Always white */
+.help-card svg {
+  color: #ffffff !important;
+  /* fill: #FFFFFF !important; */
+  stroke: #ffffff !important;
+}
+
+/* Help Card Text - Always white */
+.help-card h3 {
+  color: #ffffff !important;
+}
+
+.help-card p {
+  color: #ffffff !important;
+  opacity: 0.9;
+}
+
+/* Back button - Theme-aware */
+.help-back-btn {
+  color: var(--louna-text-primary) !important;
+}
+
+[data-theme="dark"] .help-back-btn {
+  color: #ffffff !important;
+}

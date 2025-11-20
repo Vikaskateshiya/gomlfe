@@ -1,0 +1,45 @@
+/* Account Settings Page Styles */
+
+.account-settings-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Back Button - Theme-aware */
+.account-settings-back-btn {
+  text-decoration: none !important;
+  color: var(--louna-text-primary) !important;
+  transition: all var(--louna-transition-base);
+}
+
+.account-settings-back-btn:hover {
+  color: var(--louna-primary) !important;
+}
+
+.account-settings-back-btn svg {
+  color: inherit;
+}
+
+/* Title - Theme-aware */
+.account-settings-title {
+  color: var(--louna-text-primary) !important;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: var(--louna-font-heading);
+}
+
+.account-settings-icon {
+  color: var(--louna-text-primary) !important;
+}
+
+/* Subtitle - Theme-aware */
+.account-settings-subtitle {
+  color: var(--louna-text-secondary) !important;
+  font-family: var(--louna-font-primary);
+}
+
+[data-theme="dark"] .account-settings-subtitle {
+  color: var(--louna-text-secondary) !important;
+}
+
