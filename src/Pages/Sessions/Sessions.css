@@ -1,0 +1,404 @@
+.sessions-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.search-icon {
+  color: var(--louna-text-tertiary);
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0 var(--louna-spacing-md);
+  border: 1px solid var(--louna-border-light);
+  border-radius: var(--louna-radius-md);
+  height: 45px;
+  font-size: var(--font-size-base);
+  color: var(--louna-text-primary);
+  background-color: var(--louna-bg-primary);
+  font-family: var(--louna-font-primary);
+  transition: all var(--louna-transition-base);
+}
+
+/* Light theme: explicit white background */
+:root:not([data-theme="dark"]) .search-input {
+  background-color: #FFFFFF !important;
+  border: 1px solid var(--louna-border-light) !important;
+  color: var(--louna-text-primary) !important;
+}
+
+.search-input:focus {
+  border-color: var(--louna-primary);
+  box-shadow: 0 0 0 3px var(--louna-primary-light);
+  outline: none;
+  background-color: var(--louna-bg-primary);
+  color: var(--louna-text-primary);
+}
+
+/* Light theme focus: keep white background */
+:root:not([data-theme="dark"]) .search-input:focus {
+  background-color: #FFFFFF !important;
+  border-color: var(--louna-primary) !important;
+  color: var(--louna-text-primary) !important;
+}
+
+.search-input::placeholder {
+  color: var(--louna-text-tertiary);
+}
+
+/* Ant Design Search Input Styling - White background, dark text */
+.sessions-search-input.ant-input,
+.sessions-search-input.ant-input-affix-wrapper {
+  background-color: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  color: #07173b !important;
+  border-radius: var(--louna-radius-md) !important;
+}
+
+.sessions-search-input.ant-input-affix-wrapper .ant-input {
+  background-color: #ffffff !important;
+  color: #07173b !important;
+}
+
+.sessions-search-input.ant-input:focus,
+.sessions-search-input.ant-input-affix-wrapper-focused,
+.sessions-search-input.ant-input-affix-wrapper:focus,
+.sessions-search-input.ant-input-affix-wrapper .ant-input:focus {
+  background-color: #ffffff !important;
+  border-color: #ff8e2f !important;
+  box-shadow: 0 0 0 2px rgba(255, 142, 47, 0.2) !important;
+  color: #07173b !important;
+}
+
+/* Dark theme - still use white background */
+[data-theme="dark"] .sessions-search-input.ant-input,
+[data-theme="dark"] .sessions-search-input.ant-input-affix-wrapper {
+  background-color: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  color: #07173b !important;
+}
+
+[data-theme="dark"] .sessions-search-input.ant-input-affix-wrapper .ant-input {
+  background-color: #ffffff !important;
+  color: #07173b !important;
+}
+
+[data-theme="dark"] .sessions-search-input.ant-input:focus,
+[data-theme="dark"] .sessions-search-input.ant-input-affix-wrapper-focused,
+[data-theme="dark"] .sessions-search-input.ant-input-affix-wrapper:focus,
+[data-theme="dark"] .sessions-search-input.ant-input-affix-wrapper .ant-input:focus {
+  background-color: #ffffff !important;
+  border-color: #ff8e2f !important;
+  color: #07173b !important;
+}
+
+.sessions-search-input .ant-input::placeholder {
+  color: #6b7280 !important;
+  opacity: 1;
+}
+
+.sessions-search-input .anticon {
+  color: #6b7280 !important;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Session Card - Unique styles for Sessions listing page */
+.session-card {
+  background: var(--louna-bg-primary);
+  border: 1px solid var(--louna-border-light);
+  border-radius: var(--louna-radius-lg);
+  padding: var(--louna-spacing-md) var(--louna-spacing-lg);
+  transition: all var(--louna-transition-base);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--louna-spacing-md);
+  box-shadow: var(--louna-shadow-sm);
+  position: relative;
+  overflow: hidden;
+  max-height: 200px; /* Fixed max height to prevent long cards */
+}
+
+.session-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--louna-primary);
+  opacity: 0;
+  transition: opacity var(--louna-transition-base);
+}
+
+.session-card:hover {
+  box-shadow: var(--louna-shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--louna-border-medium);
+}
+
+.session-card:hover::before {
+  opacity: 1;
+}
+
+.session-header {
+  flex: 1;
+  min-width: 0; /* Allow text truncation */
+  overflow: hidden;
+}
+
+/* Using Bootstrap classes for session info - minimal custom CSS needed */
+.session-info h5 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.session-info {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.session-meta {
+  max-height: 60px;
+  overflow: hidden;
+}
+
+.session-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.session-actions .btn {
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  border-width: 1.5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+}
+
+.session-actions .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.session-actions .btn-outline-primary:hover {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: white;
+}
+
+.session-actions .btn-outline-success:hover {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: white;
+}
+
+.session-actions .btn-outline-info:hover {
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+  color: white;
+}
+
+.session-actions .btn-outline-warning:hover {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #212529;
+}
+
+.session-actions .btn-outline-danger:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.4em 0.8em;
+  border-radius: 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Status indicators */
+.status-completed {
+  color: #28a745;
+}
+
+.status-processing {
+  color: #ffc107;
+}
+
+.status-failed {
+  color: #dc3545;
+}
+
+.status-draft {
+  color: #6c757d;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 300;
+}
+
+.modal-content {
+  background: var(--color-bg-primary);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  max-width: 400px;
+  width: 90%;
+  border: 1px solid var(--color-border-light);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .sessions-container {
+    padding: 1rem;
+  }
+
+  .session-card {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .session-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .search-container,
+  .form-select {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .session-actions .btn {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .session-actions {
+    gap: 0.25rem;
+  }
+}
+
+/* Loading and empty states */
+.text-center.py-5 {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form controls - Use default Bootstrap styles for selects */
+
+/* Button styles - Using Bootstrap default styles, PrimaryButton component for primary actions */
+
+.btn-outline-primary {
+  color: var(--color-text-primary);
+  border-color: var(--color-border-medium);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--color-primary-yellow);
+  border-color: var(--color-primary-yellow);
+  color: var(--color-text-primary) !important;
+}
+
+.btn-outline-success {
+  color: #28a745;
+  border-color: #28a745;
+}
+
+.btn-outline-success:hover {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: white !important; /* White text on green background */
+}
+
+.btn-outline-info {
+  color: #17a2b8;
+  border-color: #17a2b8;
+}
+
+.btn-outline-info:hover {
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+  color: white !important; /* White text on cyan background */
+}
+
+.btn-outline-warning {
+  color: #ffc107;
+  border-color: #ffc107;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #212529 !important; /* Dark text on yellow background for readability */
+}
+
+.btn-outline-danger {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white !important; /* White text on red background */
+}

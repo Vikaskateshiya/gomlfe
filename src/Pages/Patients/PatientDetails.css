@@ -1,0 +1,109 @@
+.patient-details-container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Enhanced Card Styles */
+.patient-details-container .card {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.patient-details-container .card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.patient-details-container .card-header {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+  padding: 1rem 1.25rem;
+}
+
+.patient-details-container .card-body {
+  padding: 1.25rem;
+}
+
+.patient-detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.patient-detail-item:hover {
+  background-color: #f8f9fa;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  margin-left: -0.5rem;
+  margin-right: -0.5rem;
+  border-radius: 6px;
+}
+
+.patient-detail-item:last-child {
+  border-bottom: none;
+}
+
+.patient-detail-item strong {
+  color: #495057;
+  min-width: 150px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.patient-detail-item span {
+  color: #212529;
+  text-align: right;
+  flex: 1;
+  font-weight: 500;
+}
+
+/* Style for "Not given" text */
+.text-muted-italic {
+  color: #6c757d !important;
+  font-style: italic;
+}
+
+.patient-detail-section {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  height: 100%;
+}
+
+.patient-detail-content {
+  min-height: 100px;
+}
+
+.patient-detail-content p {
+  margin: 0;
+  line-height: 1.6;
+  color: #495057;
+}
+
+@media (max-width: 768px) {
+  .patient-details-container {
+    padding: 1rem;
+  }
+
+  .patient-detail-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .patient-detail-item strong {
+    min-width: auto;
+  }
+
+  .patient-detail-item span {
+    text-align: left;
+  }
+}
+

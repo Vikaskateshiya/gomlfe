@@ -1,0 +1,36 @@
+/* Google AI Studio Settings Modal Styles */
+.settings-modal .modal-dialog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 1rem);
+  margin: var(--spacing-sm) auto;
+}
+
+.settings-modal .modal-content {
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+}
+
+.settings-modal .modal-header {
+  border-bottom: 1px solid var(--color-border-light);
+  padding: var(--spacing-lg);
+}
+
+.settings-modal .modal-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-xl);
+}
+
+.settings-modal .modal-body {
+  padding: var(--spacing-lg);
+  color: var(--color-text-primary);
+}
+
+.settings-modal .modal-footer {
+  border-top: 1px solid var(--color-border-light);
+  padding: var(--spacing-lg);
+}

@@ -1,0 +1,91 @@
+/* Louna AI Brand Design Tokens */
+@import './louna-brand.css';
+
+:root {
+  /* Colors - Backgrounds (Louna Brand) */
+  --color-bg-primary: var(--louna-bg-primary);
+  --color-bg-secondary: var(--louna-bg-secondary);
+  --color-bg-tertiary: var(--louna-bg-tertiary);
+  --color-bg-hover: var(--louna-bg-hover);
+  
+  /* Colors - Text (Louna Brand) */
+  --color-text-primary: var(--louna-text-primary);
+  --color-text-secondary: var(--louna-text-secondary);
+  --color-text-tertiary: var(--louna-text-tertiary);
+  --color-text-disabled: var(--louna-text-disabled);
+  
+  /* Colors - Primary Brand (Louna) */
+  --color-accent-blue: var(--louna-primary);
+  --color-accent-blue-dark: var(--louna-primary-dark);
+  --color-accent-blue-light: var(--louna-primary-light);
+  
+  /* Colors - Primary Actions (Louna Brand) */
+  --color-primary-yellow: var(--louna-accent-warning);
+  --color-primary-yellow-dark: #D97706;
+  --color-primary-yellow-light: #FEF3C7;
+  
+  /* Colors - Status (Louna Brand) */
+  --color-success: var(--louna-accent);
+  --color-success-light: #D1FAE5;
+  --color-error: var(--louna-accent-error);
+  --color-error-light: #FEE2E2;
+  --color-warning: var(--louna-accent-warning);
+  --color-warning-light: #FEF3C7;
+  --color-info: var(--louna-accent-info);
+  --color-info-light: var(--louna-primary-light);
+  
+  /* Colors - Borders (Louna Brand) */
+  --color-border-light: var(--louna-border-light);
+  --color-border-medium: var(--louna-border-medium);
+  --color-border-dark: var(--louna-border-dark);
+  
+  /* Spacing (Louna Brand) */
+  --spacing-xs: var(--louna-spacing-xs);
+  --spacing-sm: var(--louna-spacing-sm);
+  --spacing-md: var(--louna-spacing-md);
+  --spacing-lg: var(--louna-spacing-lg);
+  --spacing-xl: var(--louna-spacing-xl);
+  --spacing-2xl: var(--louna-spacing-2xl);
+  --spacing-3xl: var(--louna-spacing-3xl);
+  
+  /* Typography (Louna Brand - Raleway) */
+  --font-family-primary: var(--louna-font-primary);
+  --font-family-heading: var(--louna-font-heading);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.6;
+  
+  /* Border Radius (Louna Brand) */
+  --radius-sm: var(--louna-radius-sm);
+  --radius-md: var(--louna-radius-md);
+  --radius-lg: var(--louna-radius-lg);
+  --radius-xl: var(--louna-radius-xl);
+  --radius-2xl: var(--louna-radius-2xl);
+  --radius-full: var(--louna-radius-full);
+  
+  /* Shadows (Louna Brand) */
+  --shadow-sm: var(--louna-shadow-sm);
+  --shadow-md: var(--louna-shadow-md);
+  --shadow-lg: var(--louna-shadow-lg);
+  --shadow-xl: var(--louna-shadow-xl);
+  
+  /* Transitions (Louna Brand) */
+  --transition-fast: var(--louna-transition-fast);
+  --transition-base: var(--louna-transition-base);
+  --transition-slow: var(--louna-transition-slow);
+}
+

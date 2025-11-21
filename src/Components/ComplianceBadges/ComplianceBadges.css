@@ -1,0 +1,130 @@
+.compliance-badges-section {
+  padding: 5rem 2rem;
+  background: var(--color-bg-secondary);
+}
+
+.compliance-badges-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.compliance-badges-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+  letter-spacing: -0.5px;
+}
+
+.compliance-badges-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-3xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: var(--line-height-relaxed);
+}
+
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.badge-item {
+  background: var(--color-bg-primary);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-light);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  transition: all var(--transition-base);
+  text-align: left;
+}
+
+.badge-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-medium);
+}
+
+.badge-highlight {
+  border: 2px solid var(--color-primary-yellow);
+  background: var(--color-primary-yellow-light);
+}
+
+.badge-icon {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  background: var(--color-success);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+}
+
+.badge-highlight .badge-icon {
+  background: var(--color-primary-yellow);
+  color: var(--color-text-primary);
+}
+
+.badge-content {
+  flex: 1;
+}
+
+.badge-name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.badge-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+}
+
+.compliance-link {
+  display: inline-block;
+  color: var(--color-accent-blue);
+  text-decoration: none;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin-top: var(--spacing-lg);
+  transition: color var(--transition-base);
+}
+
+.compliance-link:hover {
+  color: var(--color-accent-blue-dark);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .compliance-badges-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .compliance-badges-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .compliance-badges-subtitle {
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-2xl);
+  }
+
+  .badges-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+}
+

@@ -1,0 +1,9 @@
+/* This file has been deprecated - card styles are now component-specific */
+/* Styles have been moved to:
+   - DashboardCard.css for dashboard cards
+   - Sessions.css for session listing cards
+   - NewSession.css for new session cards
+   - Patients.css for patient cards
+   - UseCases.css for use case cards
+   - Landing.css for feature cards
+*/

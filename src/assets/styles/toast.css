@@ -1,0 +1,133 @@
+/* Google AI Studio Toast Notifications */
+
+/* Success Toast */
+.Toastify__toast--success {
+  background-color: var(--color-bg-primary) !important;
+  color: var(--color-text-primary) !important;
+  border-left: 4px solid var(--color-success) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: var(--spacing-md) !important;
+}
+
+.Toastify__toast--success .Toastify__toast-icon {
+  color: var(--color-success) !important;
+}
+
+.Toastify__progress-bar--success {
+  background: var(--color-success) !important;
+}
+
+/* Error Toast */
+.Toastify__toast--error {
+  background-color: var(--color-bg-primary) !important;
+  color: var(--color-text-primary) !important;
+  border-left: 4px solid var(--color-error) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: var(--spacing-md) !important;
+}
+
+.Toastify__toast--error .Toastify__toast-icon {
+  color: var(--color-error) !important;
+}
+
+.Toastify__progress-bar--error {
+  background: var(--color-error) !important;
+}
+
+/* Warning Toast */
+.Toastify__toast--warning {
+  background-color: var(--color-bg-primary) !important;
+  color: var(--color-text-primary) !important;
+  border-left: 4px solid var(--color-warning) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: var(--spacing-md) !important;
+}
+
+.Toastify__toast--warning .Toastify__toast-icon {
+  color: var(--color-warning) !important;
+}
+
+.Toastify__progress-bar--warning {
+  background: var(--color-warning) !important;
+}
+
+/* Info Toast */
+.Toastify__toast--info {
+  background-color: var(--color-bg-primary) !important;
+  color: var(--color-text-primary) !important;
+  border-left: 4px solid var(--color-accent-blue) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: var(--spacing-md) !important;
+}
+
+.Toastify__toast--info .Toastify__toast-icon {
+  color: var(--color-accent-blue) !important;
+}
+
+.Toastify__progress-bar--info {
+  background: var(--color-accent-blue) !important;
+}
+
+/* Default Toast */
+.Toastify__toast--default {
+  background-color: var(--color-bg-primary) !important;
+  color: var(--color-text-primary) !important;
+  border-left: 4px solid var(--color-border-medium) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: var(--spacing-md) !important;
+}
+
+.Toastify__progress-bar--default {
+  background: var(--color-text-tertiary) !important;
+}
+
+/* Toast Container */
+.Toastify__toast-container {
+  font-family: var(--font-family-primary) !important;
+}
+
+/* Ensure auto-close works properly */
+.Toastify__toast {
+  transition: all var(--transition-slow) !important;
+  border: 1px solid var(--color-border-light) !important;
+}
+
+/* Force auto-close behavior */
+.Toastify__toast--default,
+.Toastify__toast--info,
+.Toastify__toast--success,
+.Toastify__toast--warning,
+.Toastify__toast--error {
+  animation: Toastify__slideInRight var(--transition-slow) ease !important;
+}
+
+/* Ensure progress bar works */
+.Toastify__progress-bar {
+  animation: Toastify__progress-bar 3s linear !important;
+  height: 3px !important;
+}
+
+/* Close Button */
+.Toastify__close-button {
+  color: var(--color-text-tertiary) !important;
+  opacity: 0.7 !important;
+  transition: all var(--transition-base) !important;
+}
+
+.Toastify__close-button:hover {
+  color: var(--color-text-primary) !important;
+  opacity: 1 !important;
+}
+
+/* Toast Body */
+.Toastify__toast-body {
+  font-family: var(--font-family-primary) !important;
+  font-size: var(--font-size-sm) !important;
+  line-height: var(--line-height-normal) !important;
+  color: var(--color-text-primary) !important;
+}

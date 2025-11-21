@@ -1,0 +1,9 @@
+/* Modal Centering */
+.all-users-modal .modal-dialog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 1rem);
+  margin: 0.5rem auto;
+}
+

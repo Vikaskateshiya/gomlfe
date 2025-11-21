@@ -1,0 +1,48 @@
+/* Contact Support Page Styles */
+
+.contact-support-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Contact Support Page Title - Theme-aware */
+.contact-support-title {
+  color: var(--louna-text-primary) !important;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: var(--louna-font-heading);
+}
+
+[data-theme="dark"] .contact-support-title {
+  color: #FFFFFF !important;
+}
+
+/* Contact Support Page Icon - Theme-aware */
+.contact-support-icon {
+  color: var(--louna-text-primary) !important;
+}
+
+[data-theme="dark"] .contact-support-icon {
+  color: #FFFFFF !important;
+}
+
+/* Contact Support Page Subtitle - Theme-aware */
+.contact-support-subtitle {
+  color: var(--louna-text-secondary) !important;
+  font-family: var(--louna-font-primary);
+}
+
+[data-theme="dark"] .contact-support-subtitle {
+  color: #FFFFFF !important;
+}
+
+/* Back button - Theme-aware */
+.contact-support-back-btn {
+  color: var(--louna-text-primary) !important;
+}
+
+[data-theme="dark"] .contact-support-back-btn {
+  color: #FFFFFF !important;
+}
+

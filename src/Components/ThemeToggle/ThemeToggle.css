@@ -1,0 +1,33 @@
+.theme-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--louna-border-medium);
+  background-color: var(--louna-bg-primary);
+  color: var(--louna-text-primary);
+  border-radius: var(--louna-radius-md);
+  cursor: pointer;
+  transition: all var(--louna-transition-base);
+  font-family: var(--louna-font-primary);
+}
+
+.theme-toggle-btn:hover {
+  background-color: var(--louna-bg-hover);
+  border-color: var(--louna-primary);
+  color: var(--louna-primary);
+  transform: translateY(-1px);
+  box-shadow: var(--louna-shadow-sm);
+}
+
+.theme-toggle-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.theme-toggle-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--louna-primary-light);
+}
+
